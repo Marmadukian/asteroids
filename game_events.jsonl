@@ -1,1 +1,3 @@
-{"timestamp": "16:06:54.522", "elapsed_s": 4, "frame": 287, "type": "player_hit"}
+{"timestamp": "16:28:48.860", "elapsed_s": 9, "frame": 589, "type": "asteroid_shot"}
+{"timestamp": "16:28:48.861", "elapsed_s": 9, "frame": 589, "type": "asteroid_split"}
+{"timestamp": "16:28:49.585", "elapsed_s": 10, "frame": 634, "type": "player_hit"}
